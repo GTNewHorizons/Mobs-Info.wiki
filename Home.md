@@ -1,0 +1,1 @@
+https://github.com/kuba6000/Mobs-Info/wiki
